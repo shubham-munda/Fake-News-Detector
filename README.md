@@ -17,6 +17,7 @@ This project classifies news articles as **Real** or **Fake** using classical ma
 ---
 
 ## Project Structure
+```
 Fake-News-Detector/
 ├─ Data/ # Place your CSV datasets here
 ├─ Model/
@@ -24,7 +25,7 @@ Fake-News-Detector/
 │ ├─ tfidf_vectorizer.pkl
 │ └─ train_logistic_model.py
 ├─ Preprocessing/
-  ├─ data_leakage_check.py
+│ ├─ data_leakage_check.py
 │ └─ data_cleaning.py
 ├─ Prediction/
 │ └─ predict_news.py
@@ -32,3 +33,4 @@ Fake-News-Detector/
 ├─ requirements.txt
 ├─ .gitignore
 └─ LICENSE
+```
